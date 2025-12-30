@@ -37,6 +37,7 @@ next-env.d.ts
 
 # KB files - exclude large PDFs and extracted text
 app/KB/OneDrive_1_29-12-2025/**/*.pdf
+app/KB/OneDrive_1_29-12-2025.zip
 app/KB/extracted-text/**/*.txt
 # Keep metadata structure but not the actual extracted files
 # app/KB/kb-metadata.json  # Uncomment to exclude metadata too
